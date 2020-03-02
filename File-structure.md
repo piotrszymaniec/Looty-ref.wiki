@@ -4,17 +4,17 @@ https://github.com/Traf27/looty/blob/master/looty/src/main/scala/looty/
 ├── EmbedMain.scala
 ├── LootyMain.scala
 ├── chrome
-│   ├── ChromeStorage.scala    chrome.storage object import to use in PoeCacherChrome.scala
+│   ├── ChromeStorage.scala - chrome.storage object import to use in PoeCacherChrome.scala
 │   └── StoreMaster.scala
 ├── facades
 │   └── jailed
 │       └── package.scala      ?
 ├── looty-dir-tree.html
-├── looty.scala                jQuery init and various functions
+├── looty.scala  - jQuery init and various functions
 ├── model
 │   ├── Accessible.scala        ?
-│   ├── Attributes.scala        dexterity, itellect, strength calculations helper functions
-│   ├── CharClasses.scala       main character classes, starting attributes and helper listing functions
+│   ├── Attributes.scala - dexterity, itellect, strength calculations helper functions
+│   ├── CharClasses.scala - main character classes, starting attributes and helper listing functions
 │   ├── ComputedItem.scala      
 │   ├── ComputedItemProps.scala
 │   ├── Elements.scala
